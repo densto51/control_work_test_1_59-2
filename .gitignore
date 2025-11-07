@@ -1,0 +1,2 @@
+venv/ 
+git add .gitignore main.py
